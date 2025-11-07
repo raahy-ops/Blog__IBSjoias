@@ -1,4 +1,4 @@
-# Blog__ IBS-joias
+
 IBS_joias Blog é um projeto web em desenvolvimento voltado para o universo das joias em ouro e prata.  
 O objetivo é criar uma plataforma  funcional onde posso compartilhar histórias, técnicas, lançamentos e curiosidades sobre o ser ourives.
 
